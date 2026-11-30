@@ -4,6 +4,8 @@ All notable changes to the TickTick integration for Gladys Assistant.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-11-30
+
 ### Fixed
 
 - The container image is rebuilt on a patched Alpine base (musl 1.2.6-r3,
